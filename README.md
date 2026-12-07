@@ -1,5 +1,7 @@
 ### Oi, eu sou o Lucas 🧀
 
+**Desenvolvedor de sites, apps e jogos.**
+
 Faço **sites para pequenos negócios**, de qualquer cidade ou país e no idioma que você precisar.
 Também faço aplicativos para celular, programas para computador e jogos.
 
@@ -55,6 +57,6 @@ Também faço aplicativos para celular, programas para computador e jogos.
 
 ---
 
-**In English:** I build websites for small businesses anywhere in the world, in any language, plus mobile apps, desktop programs and games. See [feitopelolucas.com.br](https://feitopelolucas.com.br/?lang=en).
+**In English:** Website, app and game developer. I build websites for small businesses anywhere in the world, in any language, plus mobile apps, desktop programs and games. See [feitopelolucas.com.br](https://feitopelolucas.com.br/?lang=en).
 
 <sub>Feito em Python e JavaScript, publicado na Cloudflare.</sub>
